@@ -18,9 +18,3 @@
   </a>
 
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0scorp919&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&hide=stars" alt="0scorp919 stats" />
-</div>
